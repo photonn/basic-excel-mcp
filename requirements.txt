@@ -1,0 +1,8 @@
+# Core dependencies for basic-excel-mcp server
+pandas>=2.0.0
+openpyxl>=3.1.0
+xlrd>=2.0.0
+
+# Additional dependencies for production deployment
+# These might be needed depending on your specific use case
+tabulate>=0.9.0  # For better markdown table formatting (pandas uses this internally)
